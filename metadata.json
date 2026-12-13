@@ -1,0 +1,8 @@
+{
+  "name": "Grownest AI — Voice Agent Platform",
+  "description": "Enterprise AI voice agent operations platform for call analytics, text conversation testing, customer management, lead qualification, and system health monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
